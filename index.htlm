@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Know You Love Me - Gossip Girl World</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: #d4af37;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 3px solid #d4af37;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-style: italic;
+            color: #ffffff;
+            margin-top: 0.5rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #ffffff;
+            padding: 2rem;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .img-center {
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+        .img-center img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        h2 {
+            color: #1a1a1a;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 0.5rem;
+            margin-top: 2rem;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+        th {
+            background-color: #1a1a1a;
+            color: #d4af37;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GOSSIP GIRL WORLD</h1>
+        <p>Sua fonte número um sobre a elite de Manhattan</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="img-center">
+            <img src="image_agent_tag_1650049118753419865" alt="Logo XOXO Gossip Girl">
+        </div>
+
+        <h2>Sobre a Série</h2>
+        <p><strong>Gossip Girl</strong> é uma famosa série de televisão dramática adolescente americana, baseada na coleção de livros escrita por Cecily von Ziegesar. Desenvolvida para a TV por Josh Schwartz e Stephanie Savage, a série foi exibida originalmente entre 2007 e 2012, somando 6 temporadas e 121 episódios.</p>
+        <p>A trama se passa no luxuoso Upper East Side de Nova York e acompanha a vida de jovens ricos cujos escândalos, relacionamentos e segredos são constantemente expostos em um blog anônimo comandado pela misteriosa "Gossip Girl" (narrada por Kristen Bell).</p>
+
+        <div class="img-center">
+            <img src="image_agent_tag_1650049118753422852" alt="Elenco principal de Gossip Girl">
+        </div>
+
+        <h2>Personagens Principais</h2>
+        <ul>
+            <li><strong>Serena van der Woodsen (Blake Lively):</strong> A garota "It Girl" do Upper East Side. Seu retorno misterioso a Nova York no primeiro episódio dá início aos eventos da série.</li>
+            <li><strong>Blair Waldorf (Leighton Meester):</strong> Conhecida como "Queen B", é ambiciosa, estrategista e apaixonada pela alta moda.</li>
+            <li><strong>Dan Humphrey (Penn Badgley):</strong> O "Lonely Boy" de Brooklyn, um aspirante a escritor que se envolve com a elite de Manhattan.</li>
+            <li><strong>Chuck Bass (Ed Westwick):</strong> Herdeiro milionário, conhecido por seu estilo sofisticado e sua personalidade complexa e manipuladora.</li>
+            <li><strong>Nate Archibald (Chace Crawford):</strong> O "Golden Boy" de Manhattan, sempre dividido entre deveres familiares e seus próprios desejos.</li>
+            <li><strong>Jenny Humphrey (Taylor Momsen):</strong> A irmã caçula de Dan, que tenta a todo custo se encaixar no grupo de Blair.</li>
+        </ul>
+
+        <h2>Fatos e Curiosidades</h2>
+        <table>
+            <tr>
+                <th>Categoria</th>
+                <th>Detalhes</th>
+            </tr>
+            <tr>
+                <td><strong>Impacto na Moda</strong></td>
+                <td>A série foi um marco fashion nos anos 2000, popularizando tiaras (marcas registradas de Blair Waldorf), gravatas borboleta e uniformes escolares estilizados.</td>
+            </tr>
+            <tr>
+                <td><strong>Locação Famosa</strong></td>
+                <td>As escadarias do Metropolitan Museum of Art (Met) em Nova York tornaram-se um dos pontos turísticos mais visitados da cidade por conta das reuniões de Blair e suas "subditas".</td>
+            </tr>
+            <tr>
+                <td><strong>Reboot (2021)</strong></td>
+                <td>Em 2021, a plataforma HBO Max lançou uma nova versão da série com um novo elenco de estudantes, explorando a era das redes sociais e do Instagram.</td>
+            </tr>
+        </table>
+
+        <h2>Frase Icônica</h2>
+        <blockquote style="font-style: italic; background: #f9f9f9; padding: 10px; border-left: 5px solid #d4af37;">
+            "You know you love me. XOXO, Gossip Girl."
+        </blockquote>
+
+    </div>
+
+    <footer>
+        <p>XOXO, Gossip Girl &copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
